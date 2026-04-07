@@ -2,7 +2,9 @@ import nodemailer from 'nodemailer';
 
 // Email service configuration
 const emailConfig = {
-  service: 'gmail',
+  host: 'smtp.gmail.com',
+  port: 587,
+  secure: false, // Use TLS
   auth: {
     user: process.env.GMAIL_EMAIL || '',
     pass: process.env.GMAIL_APP_PASSWORD || '',
